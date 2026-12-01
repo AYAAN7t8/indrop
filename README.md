@@ -23,10 +23,6 @@ Get the latest version from [Releases](../../releases/latest).
 
 ## What it does
 
-![Carrying a photo off the edge of the phone onto the laptop](screenshots/4-send-to-laptop.png)
-
-![Using the phone as the laptop's trackpad to move through a PDF](screenshots/5-phone-trackpad.png)
-
 - **Carry to send.** Hold a photo, video, file or note and carry it off any edge of the phone; it glides onto the computer's screen and saves to your chosen folder.
 - **Gallery.** Every photo and video on the phone, with swipe to select many and hold to send them together as one card.
 - **Clipboard.** Copied text lands on the computer's clipboard.
