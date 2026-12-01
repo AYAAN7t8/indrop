@@ -6,7 +6,7 @@ Send photos, videos, files and copied text from your phone to your computer by c
 
 Made by **Ayaan** · Instagram [@ayaaninframes](https://www.instagram.com/ayaaninframes/)
 
-![A card arriving on the computer](screenshots/2-arrival.png)
+![Indrop on the phone and the laptop: a card arriving on the laptop, the phone's trackpad beside it](screenshots/0-phone-and-laptop.png)
 
 ## Download
 
