@@ -2,7 +2,7 @@
 
 # Indrop
 
-Send photos, videos, files and copied text from your phone to your computer by carrying a card off the edge of the screen. Use your phone as a trackpad for the computer.
+Send photos, videos, files and copied text from your phone to your computer by carrying a card off the edge of the screen. Use your phone as a trackpad for the computer, and unlock your Windows PC with your fingerprint.
 
 Made by **Ayaan** · Instagram [@ayaaninframes](https://www.instagram.com/ayaaninframes/)
 
@@ -10,7 +10,7 @@ Made by **Ayaan** · Instagram [@ayaaninframes](https://www.instagram.com/ayaani
 
 ## Download
 
-Get the latest version from [Releases](../../releases/latest).
+Get the latest version from [Releases](../../releases/latest) or from [indrop-app.netlify.app](https://indrop-app.netlify.app/).
 
 | Platform | File | Notes |
 | --- | --- | --- |
@@ -27,7 +27,9 @@ Get the latest version from [Releases](../../releases/latest).
 - **Gallery.** Every photo and video on the phone, with swipe to select many and hold to send them together as one card.
 - **Clipboard.** Copied text lands on the computer's clipboard.
 - **Computer to phone.** Send files from the computer, or from File Explorer's Send to menu.
-- **Trackpad.** Move the pointer, click, scroll, zoom and switch apps from the phone, with the computer's apps one tap away.
+- **Trackpad.** Move the pointer, click, scroll, zoom and switch apps from the phone, with the computer's apps one tap away. See the computer's screen live behind the pad.
+- **Lock and unlock.** Lock your Windows PC from the phone, and unlock it with your fingerprint. [See how to set it up](https://indrop-app.netlify.app/help/#unlock). Needs Android 9 or newer.
+- **Keep awake.** Keep the laptop awake from the phone, also with the lid closed.
 - **Works in the background.** Share to Indrop from any app; files from the computer arrive while you use other apps.
 
 ![The light at the screen edge as a card approaches](screenshots/1-approach.png)
@@ -38,6 +40,8 @@ Get the latest version from [Releases](../../releases/latest).
 2. Install the APK on the phone. Android asks to allow installs from this source the first time.
 3. Put both on the same Wi-Fi, open Indrop on the phone and scan the code shown on the computer.
 4. Click **Allow** on the computer.
+
+Need help? The [Help page](https://indrop-app.netlify.app/help/) has a short video and pictures.
 
 The first time it runs, Windows may show **Windows protected your PC**: choose **More info**, then **Run anyway**. When Windows Firewall asks, allow Indrop on private networks so the phone can reach it.
 
