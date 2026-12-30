@@ -28,7 +28,7 @@ Get the latest version from [Releases](../../releases/latest) or from [indrop-ap
 - **Clipboard.** Copied text lands on the computer's clipboard.
 - **Computer to phone.** Send files from the computer, or from File Explorer's Send to menu.
 - **Trackpad.** Move the pointer, click, scroll, zoom and switch apps from the phone, with the computer's apps one tap away. See the computer's screen live behind the pad.
-- **Lock and unlock.** Lock your Windows PC from the phone, and unlock it with your fingerprint. [See how to set it up](https://indrop-app.netlify.app/help/#unlock). Needs Android 9 or newer.
+- **Lock and unlock.** Lock your Windows PC from the phone, and unlock it with your fingerprint. [See how to set it up](https://indrop-app.netlify.app/help/unlock/). Needs Android 9 or newer.
 - **Keep awake.** Keep the laptop awake from the phone, also with the lid closed.
 - **Works in the background.** Share to Indrop from any app; files from the computer arrive while you use other apps.
 
@@ -38,10 +38,10 @@ Get the latest version from [Releases](../../releases/latest) or from [indrop-ap
 
 1. Install Indrop on the computer and open it.
 2. Install the APK on the phone. Android asks to allow installs from this source the first time.
-3. Put both on the same Wi-Fi, open Indrop on the phone and scan the code shown on the computer.
+3. Put both on the same Wi-Fi, open Indrop on the phone, tap your computer under **Devices** and choose **Connect**.
 4. Click **Allow** on the computer.
 
-Need help? The [Help page](https://indrop-app.netlify.app/help/) has a short video and pictures.
+Need help? The [Help page](https://indrop-app.netlify.app/help/) has a guide with steps and pictures for every feature and fix.
 
 The first time it runs, Windows may show **Windows protected your PC**: choose **More info**, then **Run anyway**. When Windows Firewall asks, allow Indrop on private networks so the phone can reach it.
 
